@@ -156,3 +156,7 @@ unloaded-script {display: none;}
 .buttons-component.instance-2 {gap: 0.75rem;}
 .image-component.instance-1 > .frame {height: 13.125rem !important;}
 }
+/* Keep the new headshot fully framed in the shorter mobile photo area. */
+@media (max-width: 736px) {
+  .image-component.instance-1 > .frame > img {object-position: center 20%;}
+}
